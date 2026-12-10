@@ -4,7 +4,7 @@ stages:
     - publish
 
 default:
-    image: mcr.microsoft.com/dotnet/sdk:10.0@sha256:8c6edfb26c85153f236d26efebd9ad349aec403583f343f201ee67838b23658d
+    image: mcr.microsoft.com/dotnet/sdk:11.0@sha256:6a14ece77c00a311b43289dd63ba7ae5aec70242374648fb9c32e629a1434f7d
 
 variables:
     OUTPUT_DIR: publish/$RUNTIME/
@@ -12,7 +12,7 @@ variables:
 test:dotnet:
     stage: test
     script:
-        - dotnet test tests/SteamCollectionDownloadSizeCalculatorTests.csproj -c Release --verbosity normal -f net10.0
+        - dotnet test tests/SteamCollectionDownloadSizeCalculatorTests.csproj -c Release --verbosity normal -f net11.0
 
 analyze:sast:
     stage: analyze
@@ -33,8 +33,9 @@ publish:dotnet:
         matrix:
             - RUNTIME: ["linux-x64", "linux-arm64", "osx-x64", "osx-arm64", "win-x64", "win-arm64"]
     script:
-        - dotnet publish src/SteamCollectionDownloadSizeCalculator.csproj -c Release -f net10.0 -r $RUNTIME -o $OUTPUT_DIR --nologo --self-contained
+        - dotnet publish src/SteamCollectionDownloadSizeCalculator.csproj -c Release -f net11.0 -r $RUNTIME -o $OUTPUT_DIR --nologo --self-contained
     artifacts:
         paths:
             - $OUTPUT_DIR
         expire_in: 1 hour
+    dependencies: []
