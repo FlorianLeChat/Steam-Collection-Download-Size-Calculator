@@ -1,4 +1,4 @@
-# 📐 Steam Collection Download Size Calculator
+# ⏲️ Steam Collection Download Size Calculator
 
 ![C#](.gitlab/badges/csharp.svg)
 ![.NET](.gitlab/badges/dotnet.svg)

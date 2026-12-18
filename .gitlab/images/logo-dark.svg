@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" fill="#171a21"/>
+  <g stroke="#ffffff" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" fill="#ffffff">
+    <circle cx="64" cy="60" r="44"/>
+    <rect x="80" y="82" width="34" height="30" rx="4"/>
+  </g>
+  <g stroke="#171a21" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <circle cx="64" cy="60" r="44" fill="#66c0f4"/>
+    <rect x="80" y="82" width="34" height="30" rx="4" fill="#e8a15b"/>
+  </g>
+  <g>
+    <circle cx="64" cy="60" r="36" fill="#1b2838"/>
+    <rect x="61.5" y="27" width="5" height="10" rx="2.5" fill="#51cf66" transform="rotate(-120 64 60)"/>
+    <rect x="61.5" y="27" width="5" height="10" rx="2.5" fill="#51cf66" transform="rotate(-90 64 60)"/>
+    <rect x="61.5" y="27" width="5" height="10" rx="2.5" fill="#51cf66" transform="rotate(-60 64 60)"/>
+    <rect x="61.5" y="27" width="5" height="10" rx="2.5" fill="#c7d5e0" transform="rotate(-30 64 60)"/>
+    <rect x="61.5" y="27" width="5" height="10" rx="2.5" fill="#c7d5e0" transform="rotate(0 64 60)"/>
+    <rect x="61.5" y="27" width="5" height="10" rx="2.5" fill="#c7d5e0" transform="rotate(30 64 60)"/>
+    <rect x="61.5" y="27" width="5" height="10" rx="2.5" fill="#ffa94d" transform="rotate(60 64 60)"/>
+    <rect x="61.5" y="27" width="5" height="10" rx="2.5" fill="#ffa94d" transform="rotate(90 64 60)"/>
+    <rect x="61.5" y="27" width="5" height="10" rx="2.5" fill="#ff6b6b" transform="rotate(120 64 60)"/>
+    <path d="M60.5 60 L64 30 L67.5 60 Z" fill="#ffd43b" transform="rotate(55 64 60)"/>
+    <circle cx="64" cy="60" r="6.5" fill="#66c0f4"/>
+    <rect x="46" y="76" width="30" height="11" rx="3" fill="#0e141b"/>
+    <rect x="50" y="79" width="5" height="5" rx="1" fill="#66c0f4"/>
+    <rect x="57" y="79" width="5" height="5" rx="1" fill="#66c0f4"/>
+    <rect x="64" y="79" width="5" height="5" rx="1" fill="#66c0f4"/>
+    <rect x="91" y="82" width="12" height="30" fill="#f4c08a"/>
+    <path d="M80 104 L114 104 L114 108 Q114 112 110 112 L84 112 Q80 112 80 108 Z" fill="#c9773a"/>
+  </g>
+</svg>
